@@ -1,6 +1,6 @@
 ## Hi there 👋
 I'm Syed Faiz!
-
+I'm a coding Enthusiast!
 <!--
 **Syed0604Faiz/Syed0604Faiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
